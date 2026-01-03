@@ -1,0 +1,47 @@
+:root{
+    --mainFont: "Ubuntu", sans-serif;
+}
+
+header nav{
+    font-family: var(--mainFont);
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.navbar-nav .nav-link.active{
+    background: linear-gradient(to right, #29c2ad, #4b69e3);
+    -webkit-background-clip: text;
+    color: #fff;
+    transition: color 0.5s;
+}
+
+.navbar-nav .nav-link.active:hover{
+    color: transparent;
+}
+
+.nav-link{
+    background: linear-gradient(to right, #29c2ad, #4b69e3);
+    -webkit-background-clip: text;
+    color: #fff;
+    transition: all 0.5s;
+}
+
+.nav-link:hover{
+    color: transparent;
+}
+
+header .contact .btn{
+    font-size: 16px;
+    font-weight: 500;
+    padding: 10px 40px;
+    border-radius: 25px;
+    border: transparent solid 2px;
+    background-color: transparent;
+    background: linear-gradient(#000, #000) padding-box, linear-gradient(to right, #29c2ad, #4b69e3) border-box;
+    transition: all 0.5s;
+}
+
+header .contact .btn:hover, header .contact .btn:active{
+    border: transparent solid 2px;
+    background: linear-gradient(to right, #29c2ad, #4b69e3);
+}
